@@ -4,7 +4,7 @@
 * binary_tree_sibling - finds sibling of a node
 * @node: node we want the sibling of
 *
-* Return: pointer to the sibling node or NULL if node or parent is NULL or if no sibling
+* Return: pointer to sibling node or NULL if node or parent NULL or no sibling
 */
 binary_tree_t *binary_tree_sibling(binary_tree_t *node)
 {
