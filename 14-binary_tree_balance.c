@@ -37,11 +37,13 @@ static int binary_tree_h(const binary_tree_t *tree)
 */
 int binary_tree_balance(const binary_tree_t *tree)
 {
-	int height_l = binary_tree_h(tree->left);
-	int height_r = binary_tree_h(tree->right);
+	int height_l;
+	int height_r;
 
 	if (!tree)
 		return (0);
+	height_l = binary_tree_h(tree->left);
+	height_r = binary_tree_h(tree->right);
 	if (tree->left)
 		height_l += 1;
 	if (tree->right)
